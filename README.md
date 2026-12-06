@@ -1,4 +1,4 @@
-<img width="1012" height="532" alt="Screenshot 2026-12-05 225136" src="https://github.com/user-attachments/assets/c6d3a9e7-a0a4-4812-aaaa-a5cffcd78bd2" />## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
+## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
 | **Name:** |BAIRAVASUNDARAM A | **Reg. No.:** |26018731|
 |---|---|---|---|
@@ -105,7 +105,7 @@ According to KVL, **Vs = VR1 + VR2 + VR3**.
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
 
 <img width="1599" height="1255" alt="image" src="https://github.com/user-attachments/assets/a6b0c1f9-2674-4fcf-9191-67f6749b233f" />
-![Uploading image.png…]()
+<img width="1600" height="540" alt="image" src="https://github.com/user-attachments/assets/d38660b7-82bd-49f8-a839-c0f05f3ca2ee" />
 
 **Figure 5:** KVL calculation
 
@@ -114,9 +114,10 @@ Substitute the observed values and verify that the algebraic sum of the voltage 
 According to KCL, **It = I1 + I2 + I3**.
 
 Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
+<img width="1600" height="1390" alt="image" src="https://github.com/user-attachments/assets/92e6d28c-eace-48ef-87ad-1ff2309944e7" />
+<img width="1600" height="897" alt="image" src="https://github.com/user-attachments/assets/af0b2956-94ce-44c9-8638-c88520ab0091" />
 
-![Uploading image.png…]()
-![Uploading image.png…]()
+
  
 **Figure 6:** KCL calculation
 
